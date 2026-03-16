@@ -6,7 +6,7 @@ import domain.Usuario;
 import domain.UsuarioRepository;
 
 public class UsuarioInfrastructure implements UsuarioRepository {
-    private ArrayList<Usuario> usuarios;
+    private ArrayList<Usuario> usuarios = new ArrayList<>();
 
     @Override
     public ArrayList<Usuario> getUsuarios() {
